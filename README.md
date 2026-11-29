@@ -1,5 +1,11 @@
 # Sum up 29 November's world news in one image
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/zonkdani/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/zonkdani/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
+[View the bounty on make.fun](https://make.fun/bounty/news-image-20261129)
+
 One-page news poster for **Sunday, 29 November 2026** — an entry for the
 make.fun bounty `news-image-20261129`.
 
